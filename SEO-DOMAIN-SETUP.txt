@@ -1,0 +1,41 @@
+KAIROS WEBSITE — PRODUCTION SEO CONFIGURATION
+
+PRIMARY DOMAIN
+https://kairosecoclean.org/
+
+CANONICAL URLS
+The following are the preferred absolute, self-referencing canonical URLs:
+- https://kairosecoclean.org/
+- https://kairosecoclean.org/about/
+- https://kairosecoclean.org/services/
+- https://kairosecoclean.org/who-we-serve/
+- https://kairosecoclean.org/impact/
+- https://kairosecoclean.org/contact/
+- https://kairosecoclean.org/donation/
+
+Each indexable page has one canonical URL and a matching og:url. The Open Graph and X/Twitter preview image is an absolute HTTPS URL:
+https://kairosecoclean.org/assets/images/kairos/kairos-social-preview.webp
+
+The preview image is stored locally in the site package and is 1200 x 630 pixels (WebP). Open Graph includes og:image, og:image:secure_url, og:image:alt, og:image:type, og:image:width and og:image:height. X/Twitter uses summary_large_image and the same absolute image URL.
+
+SITEMAP AND ROBOTS
+- Sitemap: https://kairosecoclean.org/sitemap.xml
+- robots.txt references this absolute sitemap URL and allows normal crawling.
+- sitemap.xml lists only the seven canonical indexable pages.
+- /projects/ redirects to /impact/ and is not listed as a separate indexable page.
+- 404.html is noindex, follow and is not included in the sitemap.
+
+HOST CONFIGURATION STILL REQUIRED
+The files set the canonical hostname and include Apache HTTPS/non-www redirects. DNS, TLS certificates, hosting-domain attachment and search-engine property verification must be completed at the hosting provider / domain registrar.
+- Attach kairosecoclean.org to the hosting project.
+- Enable HTTPS and set kairosecoclean.org (non-www) as the primary hostname.
+- Redirect www.kairosecoclean.org to https://kairosecoclean.org/.
+- For Cloudflare Pages or another static host, add the equivalent host-level redirect because .htaccess is only read by Apache-compatible hosting.
+- After deployment, test https://kairosecoclean.org/robots.txt, /sitemap.xml and /assets/images/kairos/kairos-social-preview.webp.
+- Add the domain property in Google Search Console and submit the sitemap.
+
+OPEN GRAPH VERIFICATION
+This package uses absolute HTTPS URLs for each page's og:url and a full absolute social-preview image URL. Actual external sharing previews depend on the domain resolving publicly, HTTPS being active, and the host serving the image without authentication or blocking social crawlers. Re-test with platform sharing debuggers once the domain is live.
+
+IMPORTANT
+Search engines decide which pages to crawl and index. Canonicals and sitemaps support discovery and URL consistency but cannot guarantee ranking positions.
