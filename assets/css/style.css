@@ -1,4 +1,4 @@
-/* Kairos Ecocleaning and Sanitation Enterprise — shared design system
+/* kairos Ecocleaning and Sanitation Enterprise — shared design system
    Page content can be edited independently. Keep the data-* hooks in HTML
    for interactive features; this stylesheet is not tied to page-specific markup. */
 :root{
@@ -1015,8 +1015,8 @@ a,a:hover,a:focus,.hero h1 em,.hero h2 em,.title-rule{text-decoration:none!impor
     width:100%!important;height:53%!important;top:auto!important;bottom:58px!important;
     left:0!important;right:0!important;object-fit:contain!important;object-position:center bottom!important;
   }
-  .kairos-hero .hero-slide--portrait .hero-slide-image{height:43%!important;object-position:center bottom!important}
-  .kairos-hero .hero-slide--truck .hero-slide-image{height:40%!important;object-position:center bottom!important}
+  .kairos-hero .hero-slide--portrait .hero-slide-image{height:46%!important;object-position:center bottom!important}
+  .kairos-hero .hero-slide--truck .hero-slide-image{height:43%!important;object-position:center bottom!important}
   .kairos-hero .hero-overlay{
     background:linear-gradient(180deg,#042b1d 0%,rgba(4,43,29,.98) 38%,rgba(4,43,29,.88) 53%,rgba(4,43,29,.30) 76%,rgba(4,43,29,.16) 100%)!important;
   }
@@ -1037,8 +1037,8 @@ a,a:hover,a:focus,.hero h1 em,.hero h2 em,.title-rule{text-decoration:none!impor
 @media(max-width:420px){
   .hero.kairos-hero{min-height:830px!important}
   .kairos-hero .hero-content{padding-top:42px!important;padding-bottom:230px!important}
-  .kairos-hero .hero-slide--portrait .hero-slide-image{height:42%!important}
-  .kairos-hero .hero-slide--truck .hero-slide-image{height:39%!important}
+  .kairos-hero .hero-slide--portrait .hero-slide-image{height:45%!important}
+  .kairos-hero .hero-slide--truck .hero-slide-image{height:42%!important}
 }
 
 
