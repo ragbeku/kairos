@@ -1,0 +1,47 @@
+KAIROS WEBSITE — FINAL SEO CONFIGURATION
+
+PRIMARY DOMAIN
+https://kairosecoclean.org/
+
+CANONICAL URLS
+Each indexable page uses one absolute, self-referencing canonical URL:
+- https://kairosecoclean.org/
+- https://kairosecoclean.org/about/
+- https://kairosecoclean.org/services/
+- https://kairosecoclean.org/who-we-serve/
+- https://kairosecoclean.org/impact/
+- https://kairosecoclean.org/contact/
+- https://kairosecoclean.org/donation/
+
+Each page's og:url matches its canonical URL. Open Graph and X/Twitter preview images use:
+https://kairosecoclean.org/assets/images/kairos/kairos-social-preview.webp
+
+SITEMAP AND ROBOTS
+- Sitemap: https://kairosecoclean.org/sitemap.xml
+- robots.txt references the sitemap on the primary domain.
+- sitemap.xml contains only the seven canonical, indexable pages.
+- /projects/ redirects to /impact/ and is not listed as an independent page.
+- 404.html is marked noindex, follow and is not listed in the sitemap.
+
+HOST CONFIGURATION STILL REQUIRED
+The code package cannot configure DNS, TLS certificates, hosting aliases or Search Console.
+- Set kairosecoclean.org as the primary hostname.
+- Enable HTTPS.
+- Redirect http:// and https://www.kairosecoclean.org/ to https://kairosecoclean.org/.
+- For Apache hosting, the included .htaccess provides host and HTTPS redirects. For Cloudflare Pages or another static host, configure equivalent host-level redirects in the hosting dashboard.
+- After deployment, open /robots.txt and /sitemap.xml, then verify the domain in Google Search Console and submit the sitemap.
+
+OPEN GRAPH VERIFICATION
+Open Graph tags and X/Twitter cards are present on all seven indexable pages. Their preview-image URLs point to the local 1200 x 630 image on the new domain. After DNS and HTTPS are active, test the page URLs in the relevant social platform preview debuggers; cached previews may need to be refreshed.
+
+CONTENT AND CLAIMS
+Company-provided impact figures should be supported by current records and a stated reporting period. No additional achievements, donor endorsements or financial targets have been invented.
+
+DONATION PAGE
+The truck is identified as a proposed acquisition, not as a vehicle already owned by Kairos. The account holder, account number and branch are shown as supplied. The bank name is written using its current corporate spelling, Societe Generale Ghana PLC. Confirm the exact legal beneficiary name and branch against the bank's records before publishing. No SWIFT/BIC has been invented; international donors should contact Kairos for the correct transfer instructions.
+
+CONTACT FORM
+The enquiry form opens the visitor's default email application with a prefilled message to kairosecocleaningandsanitation@gmail.com. It is not a server-backed form and does not store submissions.
+
+SEO NOTE
+Canonical tags and sitemaps support discovery and canonicalisation but do not guarantee indexing or rankings. DNS, hosting, HTTPS and Search Console must be configured separately.
